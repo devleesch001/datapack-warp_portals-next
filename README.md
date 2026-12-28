@@ -15,7 +15,7 @@ https://github.com/gabriel-pinheiro/datapacks/assets/56726395/badcf745-74c5-4ca9
 
 ## Supported Minecraft Versions
 
-- Minecraft Java Edition **1.20** through **26.3** (Data Pack formats `15` – `121.0`).
+- Minecraft Java Edition **1.20** through **26.4** (Data Pack formats `15` – `129.0`).
 
 ## Usage
 
