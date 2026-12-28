@@ -4,7 +4,7 @@
         "pack_format": 15,
 		"supported_formats": {"min_inclusive": 15, "max_inclusive": 2147483647},
 		"min_format": 15,
-		"max_format": 2147483647
+		"max_format": 121
     },
 	"overlays": {
 		"entries": [
@@ -48,6 +48,11 @@
 				"formats": {"min_inclusive": 71, "max_inclusive": 2147483647},
 				"directory": "overlay_71",
 				"min_format": 71,
+				"max_format": 2147483647
+			},
+			{
+				"directory": "overlay_121",
+				"min_format": 121,
 				"max_format": 2147483647
 			}
 		]

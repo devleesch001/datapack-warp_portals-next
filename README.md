@@ -13,6 +13,10 @@ This datapack doesn't use chunk loading, unlike most teleportation datapacks, wh
 
 https://github.com/gabriel-pinheiro/datapacks/assets/56726395/badcf745-74c5-4ca9-8f73-4bfb9a575b83
 
+## Supported Minecraft Versions
+
+- Minecraft Java Edition **1.20** through **26.3** (Data Pack formats `15` – `121.0`).
+
 ## Usage
 
 ### Forging the Portal Wand
