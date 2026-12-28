@@ -17,10 +17,11 @@ jobs:
       - name: Zip datapack folder
         run: |
           cd datapack
-          zip -r ../warp-portals.zip .
+          zip -r ../warp_portals-next.zip .
       - name: Upload zipped datapack
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: warp_portals-next-datapack
           path: warp_portals-next.zip
+          if-no-files-found: error
 

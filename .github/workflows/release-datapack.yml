@@ -4,6 +4,9 @@ permissions:
   contents: write
 
 on:
+  push:
+    tags:
+      - 'v*'
   release:
     types: [published]
 
@@ -17,10 +20,12 @@ jobs:
         run: |
           cd datapack
           zip -r ../warp_portals-next-${{ github.ref_name }}.zip .
-      - name: Upload release asset
-        uses: softprops/action-gh-release@v2
+      - name: Create release and upload asset
+        uses: softprops/action-gh-release@v3
         with:
           files: warp_portals-next-${{ github.ref_name }}.zip
+          generate_release_notes: true
+          fail_on_unmatched_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
